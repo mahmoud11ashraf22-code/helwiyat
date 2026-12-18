@@ -337,8 +337,8 @@
       <div class="sec-head">
         <div>
           <span class="kicker">من شغلنا</span>
-          <h2 class="display">صور من صواني البيت</h2>
-          <p>كل صينية بتطلع من الفرن على نفس الشكل ده.</p>
+          <h2 class="display">صور من شغلنا</h2>
+          <p>لسه مفيش صور مرفوعة. المكان ده مخصص لصور المحل — أول ما ترفعها بتظهر هنا لوحدها.</p>
         </div>
       </div>
       <div class="gal-grid" id="gal"></div>
@@ -455,8 +455,7 @@ const CATS = [
 ];
 
 /* صور قسم «من شغلنا» — لو الصورة مش موجودة بيتحول لمكان فاضي */
-const GALLERY = ["images/work-1.jpg","images/work-2.jpg","images/work-3.jpg",
-                 "images/work-4.jpg","images/work-5.jpg","images/work-6.jpg"];
+const GALLERY = [1,2,3,4,5,6].map(n => `images/works/work-${n}.jpg`);
 
 /* =========================================================
    2) السلة
